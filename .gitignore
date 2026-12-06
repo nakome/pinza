@@ -1,0 +1,10 @@
+# Compilación
+target/
+# Binarios y paquetes
+*.exe
+*.zip
+# Datos de usuario (capturas, historial del portapapeles) y registros
+Pinza datos/
+*.log
+.env
+.env.*
